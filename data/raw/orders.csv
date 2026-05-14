@@ -1,0 +1,10 @@
+order_id,customer_id,product,category,amount,order_date
+201,C001,Laptop,Electronics,55000,2025-05-02
+202,C002,Shoes,Fashion,3500,2025-05-02
+203,C003,Rice,Grocery,1200,2025-05-02
+204,C004,Mobile,Electronics,22000,2025-05-02
+205,C005,Tshirt,FASHION,1800,2025-05-02
+206,C009,Headphones,Electronics,2500,2025-05-02
+207,,Watch,Fashion,4000,2025-05-02
+208,C003,Wheat,Grocery,-200,2025-05-02
+209,C001,Laptop,Electronics,55000,2025-05-02
